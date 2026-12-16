@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-16",
+  "tables_collected": {
+    "cn_index": 35836,
+    "global_index": 2183,
+    "fx": 1136,
+    "commodities": 1375,
+    "crypto": 798
+  },
+  "status": "success"
+}
